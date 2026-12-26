@@ -98,6 +98,7 @@ The icons may not be reused in other projects without the proper flaticon licens
 -->
 ### **WORK IN PROGRESS**
 - (Voodoo2man) Health: improved missing object diagnostics with exact widget IDs and direct links to each affected widget or script location
+- (@GermanBluefox) Overview: the js-controller update in the "System status" tile is no longer cut off
 
 ### 8.4.4 (2026-12-25)
 - (@searchformyusername) Quick access: the Node.js update symbol of a host is only shown for an update within the installed major version (#3152)
