@@ -2875,5 +2875,11 @@
     "Adapter is not installed": "Адаптер не встановлено",
     "Delete settings": "Видалити налаштування",
     "Keep settings": "Залишити налаштування",
-    "Settings exist in %s objects": "Налаштування є в %s об'єктах"
+    "Settings exist in %s objects": "Налаштування є в %s об'єктах",
+    "Export documentation": "Експорт документації",
+    "Creates a manual of this installation as a Markdown file: hosts, instances, rooms and devices, and what depends on each device.": "Створює посібник цього встановлення як файл Markdown: хости, екземпляри, кімнати та пристрої, а також що залежить від кожного пристрою.",
+    "The file contains names and IDs, e.g. of rooms, devices and scripts, but no values, no settings of the instances and no source code. Check it before you pass it on.": "Файл містить назви та ID, наприклад кімнат, пристроїв і скриптів, але не містить значень, налаштувань екземплярів і вихідного коду. Перевірте його, перш ніж передавати.",
+    "Every instance is asked what it uses. This can take up to half a minute.": "Кожен екземпляр запитується, що він використовує. Це може тривати до пів хвилини.",
+    "Create file": "Створити файл",
+    "The documentation could not be created: %s": "Не вдалося створити документацію: %s"
 }
