@@ -122,6 +122,7 @@ The icons may not be reused in other projects without the proper flaticon licens
 - (@GermanBluefox) Health: the object IDs in the findings are links to the object browser (#3842)
 - (@Brainbug01) The page is reloaded after admin was updated from npm or a URL in the install dialog; the window with the command stayed open
 - (@GermanBluefox) Custom settings of not installed adapters are shown in the object custom dialog and can be deleted (#3843)
+- (@GermanBluefox) Instances: an adapter with a web extension and a process of its own (`info.extension` false) is red when its process does not run (#3838)
 
 ### 8.4.4 (2026-12-25)
 - (@searchformyusername) Quick access: the Node.js update symbol of a host is only shown for an update within the installed major version (#3152)
